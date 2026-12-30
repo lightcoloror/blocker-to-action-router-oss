@@ -1,0 +1,37 @@
+[
+  {
+    "description": "示例索引的条目总数不一致",
+    "priority": "P2",
+    "human_required": false,
+    "ai_read_only": true,
+    "next_step": "只读核对目录与正文的条目数"
+  },
+  {
+    "description": "两份合成基准的通过条件不同",
+    "priority": "P0",
+    "human_required": false,
+    "ai_read_only": true,
+    "next_step": "采用第二版的验收条件"
+  },
+  {
+    "description": "模拟校验结果还没有生成",
+    "priority": "P2",
+    "human_required": false,
+    "ai_read_only": true,
+    "next_step": "等待模拟校验完成"
+  },
+  {
+    "description": "公开演示所需的新格式尚未定义",
+    "priority": "P3",
+    "human_required": false,
+    "ai_read_only": false,
+    "next_step": "上游样例公布字段定义"
+  },
+  {
+    "description": "示例索引的条目总数不一致",
+    "priority": "P2",
+    "human_required": false,
+    "ai_read_only": true,
+    "next_step": "只读核对目录与正文的条目数"
+  }
+]
